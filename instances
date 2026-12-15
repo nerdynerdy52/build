@@ -1,6 +1,6 @@
 local Instances = {
 	Room = Instance.new("Model"),
-	Model = Instance.new("Model"),
+	Rig = Instance.new("Model"),
 	Torso = Instance.new("Part"),
 	Head = Instance.new("Part"),
 	Mesh = Instance.new("SpecialMesh"),
@@ -16,8 +16,8 @@ local Instances = {
 	Music_2 = Instance.new("Sound"),
 	EqualizerSoundEffect = Instance.new("EqualizerSoundEffect"),
 	Radio_2 = Instance.new("Model"),
+	Model = Instance.new("Model"),
 	Model_2 = Instance.new("Model"),
-	Model_3 = Instance.new("Model"),
 	Part_2 = Instance.new("Part"),
 	Part_3 = Instance.new("Part"),
 	Part_4 = Instance.new("Part"),
@@ -26,7 +26,7 @@ local Instances = {
 	Part_7 = Instance.new("Part"),
 	Part_8 = Instance.new("Part"),
 	Part_9 = Instance.new("Part"),
-	Model_4 = Instance.new("Model"),
+	Model_3 = Instance.new("Model"),
 	Part_10 = Instance.new("Part"),
 	Part_11 = Instance.new("Part"),
 	Part_12 = Instance.new("Part"),
@@ -37,8 +37,6 @@ local Instances = {
 	Part_17 = Instance.new("Part"),
 	Part_18 = Instance.new("Part"),
 	Part_19 = Instance.new("Part"),
-	Union = Instance.new("UnionOperation"),
-	Union_to_MusicPlayer_Strong_Joint = Instance.new("ManualWeld"),
 	Part_20 = Instance.new("Part"),
 	Part_21 = Instance.new("Part"),
 	Part_22 = Instance.new("Part"),
@@ -48,6 +46,8 @@ local Instances = {
 	Part_26 = Instance.new("Part"),
 	Part_27 = Instance.new("Part"),
 	Part_28 = Instance.new("Part"),
+	Union = Instance.new("UnionOperation"),
+	Union_to_MusicPlayer_Strong_Joint = Instance.new("ManualWeld"),
 	Wall2 = Instance.new("Part"),
 	Presentation = Instance.new("Part"),
 	SurfaceGui = Instance.new("SurfaceGui"),
@@ -71,22 +71,23 @@ local Instances = {
 Instances.Room.Name = "Room"
 Instances.Room.Parent = game.Workspace
 
-Instances.Model.Name = ""
-Instances.Model.Parent = Instances.Room
+Instances.Rig.Name = "Rig"
+Instances.Rig.PrimaryPart = game.Workspace.Room.Rig.Head
+Instances.Rig.Parent = Instances.Room
 
 Instances.Torso.Name = "Torso"
 Instances.Torso.Anchored = true
 Instances.Torso.RightSurface = Enum.SurfaceType.Weld
 Instances.Torso.LeftSurface = Enum.SurfaceType.Weld
 Instances.Torso.CFrame = CFrame.new(-6.71, 10003.5, -0.79, 0.71, 0, -0.71, 0, 1, 0, 0.71, 0, 0.71)
-Instances.Torso.Parent = Instances.Model
+Instances.Torso.Parent = Instances.Rig
 
 Instances.Head.Name = "Head"
 Instances.Head.Anchored = true
 Instances.Head.TopSurface = Enum.SurfaceType.Smooth
 Instances.Head.CFrame = CFrame.new(-6.71, 10005, -0.79, 0.71, 0, -0.71, 0, 1, 0, 0.71, 0, 0.71)
 Instances.Head.PivotOffset = CFrame.new(0, -4.5, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1)
-Instances.Head.Parent = Instances.Model
+Instances.Head.Parent = Instances.Rig
 
 Instances.Mesh.Name = "Mesh"
 Instances.Mesh.Parent = Instances.Head
@@ -99,20 +100,20 @@ Instances.Left_Arm.Name = "Left Arm"
 Instances.Left_Arm.Anchored = true
 Instances.Left_Arm.CanCollide = false
 Instances.Left_Arm.CFrame = CFrame.new(-7.77, 10003.5, -1.85, 0.71, 0, -0.71, 0, 1, 0, 0.71, 0, 0.71)
-Instances.Left_Arm.Parent = Instances.Model
+Instances.Left_Arm.Parent = Instances.Rig
 
 Instances.Right_Leg.Name = "Right Leg"
 Instances.Right_Leg.Anchored = true
 Instances.Right_Leg.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Right_Leg.CanCollide = false
 Instances.Right_Leg.CFrame = CFrame.new(-6.35, 10001.5, -0.44, 0.71, 0, -0.71, 0, 1, 0, 0.71, 0, 0.71)
-Instances.Right_Leg.Parent = Instances.Model
+Instances.Right_Leg.Parent = Instances.Rig
 
 Instances.Right_Arm.Name = "Right Arm"
 Instances.Right_Arm.Anchored = true
 Instances.Right_Arm.CanCollide = false
 Instances.Right_Arm.CFrame = CFrame.new(-5.65, 10003.5, 0.27, 0.71, 0, -0.71, 0, 1, 0, 0.71, 0, 0.71)
-Instances.Right_Arm.Parent = Instances.Model
+Instances.Right_Arm.Parent = Instances.Rig
 
 Instances.HumanoidRootPart.Name = "HumanoidRootPart"
 Instances.HumanoidRootPart.Anchored = true
@@ -121,17 +122,18 @@ Instances.HumanoidRootPart.BottomSurface = Enum.SurfaceType.Smooth
 Instances.HumanoidRootPart.CanCollide = false
 Instances.HumanoidRootPart.Transparency = 1
 Instances.HumanoidRootPart.CFrame = CFrame.new(-6.71, 10003.5, -0.79, 0.71, 0, -0.71, 0, 1, 0, 0.71, 0, 0.71)
-Instances.HumanoidRootPart.Parent = Instances.Model
+Instances.HumanoidRootPart.Parent = Instances.Rig
 
 Instances.Left_Leg.Name = "Left Leg"
 Instances.Left_Leg.Anchored = true
 Instances.Left_Leg.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Left_Leg.CanCollide = false
 Instances.Left_Leg.CFrame = CFrame.new(-7.06, 10001.5, -1.15, 0.71, 0, -0.71, 0, 1, 0, 0.71, 0, 0.71)
-Instances.Left_Leg.Parent = Instances.Model
+Instances.Left_Leg.Parent = Instances.Rig
 
 Instances.Humanoid_2.Name = "Humanoid"
-Instances.Humanoid_2.Parent = Instances.Model
+Instances.Humanoid_2.DisplayDistanceType = Enum.HumanoidDisplayDistanceType.None
+Instances.Humanoid_2.Parent = Instances.Rig
 
 Instances.Classic_Radio.Name = "Classic Radio"
 Instances.Classic_Radio.Parent = Instances.Room
@@ -162,11 +164,11 @@ Instances.EqualizerSoundEffect.Parent = Instances.Music_2
 Instances.Radio_2.Name = "Radio"
 Instances.Radio_2.Parent = Instances.Classic_Radio
 
-Instances.Model_2.Name = "Model"
-Instances.Model_2.Parent = Instances.Radio_2
+Instances.Model.Name = "Model"
+Instances.Model.Parent = Instances.Radio_2
 
-Instances.Model_3.Name = "Model"
-Instances.Model_3.Parent = Instances.Model_2
+Instances.Model_2.Name = "Model"
+Instances.Model_2.Parent = Instances.Model
 
 Instances.Part_2.Name = "Part"
 Instances.Part_2.Anchored = true
@@ -174,7 +176,7 @@ Instances.Part_2.Material = Enum.Material.Metal
 Instances.Part_2.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_2.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_2.CFrame = CFrame.new(-7.7, 10003.2, -3.97, 0.97, 0, -0.26, 0, 1, 0, 0.26, 0, 0.97)
-Instances.Part_2.Parent = Instances.Model_3
+Instances.Part_2.Parent = Instances.Model_2
 
 Instances.Part_3.Name = "Part"
 Instances.Part_3.Anchored = true
@@ -182,7 +184,7 @@ Instances.Part_3.Material = Enum.Material.Metal
 Instances.Part_3.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_3.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_3.CFrame = CFrame.new(-7.7, 10003.33, -3.97, 0.97, 0, -0.26, 0, 1, 0, 0.26, 0, 0.97)
-Instances.Part_3.Parent = Instances.Model_3
+Instances.Part_3.Parent = Instances.Model_2
 
 Instances.Part_4.Name = "Part"
 Instances.Part_4.Anchored = true
@@ -190,7 +192,7 @@ Instances.Part_4.Material = Enum.Material.Metal
 Instances.Part_4.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_4.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_4.CFrame = CFrame.new(-7.94, 10003.42, -4.03, 0.26, 0, 0.97, 0, 1, 0, -0.97, 0, 0.26)
-Instances.Part_4.Parent = Instances.Model_3
+Instances.Part_4.Parent = Instances.Model_2
 
 Instances.Part_5.Name = "Part"
 Instances.Part_5.Anchored = true
@@ -198,7 +200,7 @@ Instances.Part_5.Material = Enum.Material.Metal
 Instances.Part_5.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_5.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_5.CFrame = CFrame.new(-7.46, 10003.42, -3.9, 0.26, 0, 0.97, 0, 1, 0, -0.97, 0, 0.26)
-Instances.Part_5.Parent = Instances.Model_3
+Instances.Part_5.Parent = Instances.Model_2
 
 Instances.Part_6.Name = "Part"
 Instances.Part_6.Anchored = true
@@ -206,7 +208,7 @@ Instances.Part_6.Material = Enum.Material.Metal
 Instances.Part_6.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_6.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_6.CFrame = CFrame.new(-7.46, 10003.23, -3.9, 0.26, 0, 0.97, 0, 1, 0, -0.97, 0, 0.26)
-Instances.Part_6.Parent = Instances.Model_3
+Instances.Part_6.Parent = Instances.Model_2
 
 Instances.Part_7.Name = "Part"
 Instances.Part_7.Anchored = true
@@ -214,7 +216,7 @@ Instances.Part_7.Material = Enum.Material.Metal
 Instances.Part_7.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_7.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_7.CFrame = CFrame.new(-7.94, 10003.23, -4.03, 0.26, 0, 0.97, 0, 1, 0, -0.97, 0, 0.26)
-Instances.Part_7.Parent = Instances.Model_3
+Instances.Part_7.Parent = Instances.Model_2
 
 Instances.Part_8.Name = "Part"
 Instances.Part_8.Anchored = true
@@ -222,7 +224,7 @@ Instances.Part_8.Material = Enum.Material.Metal
 Instances.Part_8.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_8.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_8.CFrame = CFrame.new(-7.7, 10003.46, -3.97, 0.97, 0, -0.26, 0, 1, 0, 0.26, 0, 0.97)
-Instances.Part_8.Parent = Instances.Model_3
+Instances.Part_8.Parent = Instances.Model_2
 
 Instances.Part_9.Name = "Part"
 Instances.Part_9.Anchored = true
@@ -230,10 +232,10 @@ Instances.Part_9.Material = Enum.Material.Neon
 Instances.Part_9.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_9.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_9.CFrame = CFrame.new(-7.67, 10003.33, -4.09, 0.97, 0, -0.26, 0, 1, 0, 0.26, 0, 0.97)
-Instances.Part_9.Parent = Instances.Model_2
+Instances.Part_9.Parent = Instances.Model
 
-Instances.Model_4.Name = "Model"
-Instances.Model_4.Parent = Instances.Radio_2
+Instances.Model_3.Name = "Model"
+Instances.Model_3.Parent = Instances.Radio_2
 
 Instances.Part_10.Name = "Part"
 Instances.Part_10.Anchored = true
@@ -241,7 +243,7 @@ Instances.Part_10.Material = Enum.Material.Wood
 Instances.Part_10.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_10.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_10.CFrame = CFrame.new(-7.42, 10003.52, -3.48, 0.97, 0, -0.26, 0, 1, 0, 0.26, 0, 0.97)
-Instances.Part_10.Parent = Instances.Model_4
+Instances.Part_10.Parent = Instances.Model_3
 
 Instances.Part_11.Name = "Part"
 Instances.Part_11.Anchored = true
@@ -249,7 +251,7 @@ Instances.Part_11.Material = Enum.Material.Wood
 Instances.Part_11.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_11.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_11.CFrame = CFrame.new(-7.42, 10003.08, -3.48, 0.97, 0, -0.26, 0, 1, 0, 0.26, 0, 0.97)
-Instances.Part_11.Parent = Instances.Model_4
+Instances.Part_11.Parent = Instances.Model_3
 
 Instances.Part_12.Name = "Part"
 Instances.Part_12.Anchored = true
@@ -257,7 +259,7 @@ Instances.Part_12.Material = Enum.Material.Wood
 Instances.Part_12.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_12.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_12.CFrame = CFrame.new(-8.21, 10003.4, -3.69, 0.26, 0, 0.97, 0, 1, 0, -0.97, 0, 0.26)
-Instances.Part_12.Parent = Instances.Model_4
+Instances.Part_12.Parent = Instances.Model_3
 
 Instances.Part_13.Name = "Part"
 Instances.Part_13.Anchored = true
@@ -265,7 +267,7 @@ Instances.Part_13.Material = Enum.Material.Wood
 Instances.Part_13.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_13.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_13.CFrame = CFrame.new(-8.21, 10002.75, -3.69, 0.26, 0, 0.97, 0, 1, 0, -0.97, 0, 0.26)
-Instances.Part_13.Parent = Instances.Model_4
+Instances.Part_13.Parent = Instances.Model_3
 
 Instances.Part_14.Name = "Part"
 Instances.Part_14.Anchored = true
@@ -273,7 +275,7 @@ Instances.Part_14.Material = Enum.Material.Wood
 Instances.Part_14.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_14.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_14.CFrame = CFrame.new(-7.42, 10002.63, -3.48, 0.97, 0, -0.26, 0, 1, 0, 0.26, 0, 0.97)
-Instances.Part_14.Parent = Instances.Model_4
+Instances.Part_14.Parent = Instances.Model_3
 
 Instances.Part_15.Name = "Part"
 Instances.Part_15.Anchored = true
@@ -281,7 +283,7 @@ Instances.Part_15.Material = Enum.Material.Wood
 Instances.Part_15.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_15.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_15.CFrame = CFrame.new(-6.62, 10003.4, -3.26, 0.26, 0, 0.97, 0, 1, 0, -0.97, 0, 0.26)
-Instances.Part_15.Parent = Instances.Model_4
+Instances.Part_15.Parent = Instances.Model_3
 
 Instances.Part_16.Name = "Part"
 Instances.Part_16.Anchored = true
@@ -289,7 +291,7 @@ Instances.Part_16.Material = Enum.Material.Wood
 Instances.Part_16.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_16.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_16.CFrame = CFrame.new(-6.62, 10002.75, -3.26, 0.26, 0, 0.97, 0, 1, 0, -0.97, 0, 0.26)
-Instances.Part_16.Parent = Instances.Model_4
+Instances.Part_16.Parent = Instances.Model_3
 
 Instances.Part_17.Name = "Part"
 Instances.Part_17.Anchored = true
@@ -314,15 +316,6 @@ Instances.Part_19.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_19.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_19.CFrame = CFrame.new(-7.82, 10002.73, -3.89, 0.26, 0, 0.97, 0, 1, 0, -0.97, 0, 0.26)
 Instances.Part_19.Parent = Instances.Radio_2
-
-Instances.Union.Name = "Union"
-Instances.Union.Anchored = true
-Instances.Union.Material = Enum.Material.Metal
-Instances.Union.CFrame = CFrame.new(-7.39, 10003.08, -3.56, 0.26, 0, 0.97, 0, 1, 0, -0.97, 0, 0.26)
-Instances.Union.Parent = Instances.Radio_2
-
-Instances.Union_to_MusicPlayer_Strong_Joint.Name = "Union-to-MusicPlayer Strong Joint"
-Instances.Union_to_MusicPlayer_Strong_Joint.Parent = Instances.Union
 
 Instances.Part_20.Name = "Part"
 Instances.Part_20.Anchored = true
@@ -395,6 +388,15 @@ Instances.Part_28.TopSurface = Enum.SurfaceType.Smooth
 Instances.Part_28.BottomSurface = Enum.SurfaceType.Smooth
 Instances.Part_28.CFrame = CFrame.new(-8.14, 10004.43, -3.34, -0, -0.26, 0.97, 1, -0, 0, 0, 0.97, 0.26)
 Instances.Part_28.Parent = Instances.Radio_2
+
+Instances.Union.Name = "Union"
+Instances.Union.Anchored = true
+Instances.Union.Material = Enum.Material.Metal
+Instances.Union.CFrame = CFrame.new(-7.39, 10003.08, -3.56, 0.26, 0, 0.97, 0, 1, 0, -0.97, 0, 0.26)
+Instances.Union.Parent = Instances.Radio_2
+
+Instances.Union_to_MusicPlayer_Strong_Joint.Name = "Union-to-MusicPlayer Strong Joint"
+Instances.Union_to_MusicPlayer_Strong_Joint.Parent = Instances.Union
 
 Instances.Wall2.Name = "Wall2"
 Instances.Wall2.Anchored = true
