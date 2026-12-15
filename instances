@@ -69,10 +69,9 @@ local Instances = {
 }
 
 Instances.Room.Name = "Room"
-Instances.Room.Parent = game.Workspace
+Instances.Room.Parent = workspace
 
 Instances.Rig.Name = "Rig"
-Instances.Rig.PrimaryPart = game.Workspace.Room.Rig.Head
 Instances.Rig.Parent = Instances.Room
 
 Instances.Torso.Name = "Torso"
