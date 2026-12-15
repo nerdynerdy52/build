@@ -526,7 +526,7 @@ Instances.Table.CFrame = CFrame.new(-5.65, 10001.5, -1.85, 0.71, 0, -0.71, 0, 1,
 Instances.Table.Parent = Instances.Room
 
 local TweenService = game:GetService("TweenService")
-local part = Instances.Presentation
+local part = workspace.Room.Presentation
 local tweenInfo = TweenInfo.new(
 	2,
 	Enum.EasingStyle.Sine,
