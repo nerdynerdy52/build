@@ -72,7 +72,6 @@ Instances.Room.Name = "Room"
 Instances.Room.Parent = game.Workspace
 
 Instances.Model.Name = ""
-Instances.Model.PrimaryPart = game.Workspace.Room[""].Head
 Instances.Model.Parent = Instances.Room
 
 Instances.Torso.Name = "Torso"
