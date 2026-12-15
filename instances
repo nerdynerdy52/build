@@ -637,7 +637,6 @@ Union.Rotation = Vector3.new(0.000000, 75.003998, 0.000000)
 
 local Union_to_MusicPlayer_Strong_Joint = Instance.new("ManualWeld")
 Union_to_MusicPlayer_Strong_Joint.Name = "Union-to-MusicPlayer Strong Joint"
-Union_to_MusicPlayer_Strong_Joint.Active = false
 Union_to_MusicPlayer_Strong_Joint.Enabled = true
 Union_to_MusicPlayer_Strong_Joint.C0 = CFrame.new(-0.425014, 0.488752, 0.913788) * CFrame.Angles(-1.570796, 0.000000, -3.141593)
 Union_to_MusicPlayer_Strong_Joint.C1 = CFrame.new(-0.117294, 0.032735, 0.658604) * CFrame.Angles(-1.570796, 0.000000, -3.141593)
